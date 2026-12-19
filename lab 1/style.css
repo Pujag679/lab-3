@@ -1,5 +1,4 @@
 
-/* General Styling */
 * {
     margin: 0;
     padding: 0;
@@ -13,13 +12,12 @@ html {
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
-    background-color: #f4f7fb;
+    background-color: #f0fdf4;
     color: #333;
 }
 
-/* Header and Navigation */
 header {
-    background-color: #172554;
+    background-color: #064e3b;
     padding: 15px 8%;
     position: sticky;
     top: 0;
@@ -49,10 +47,9 @@ header {
 }
 
 .nav-links a:hover {
-    color: #60a5fa;
+    color: #6ee7b7;
 }
 
-/* Home Section */
 .hero {
     display: flex;
     justify-content: space-around;
@@ -71,7 +68,7 @@ header {
 }
 
 .hero-content span {
-    color: #2563eb;
+    color: #059669;
 }
 
 .hero-content h2 {
@@ -88,14 +85,13 @@ header {
     height: 250px;
     object-fit: cover;
     border-radius: 50%;
-    border: 4px solid #2563eb;
+    border: 4px solid #059669;
     box-shadow: 0 5px 15px #00000025;
 }
 
-/* Buttons */
 .btn {
     display: inline-block;
-    background-color: #2563eb;
+    background-color: #059669;
     color: white;
     padding: 10px 22px;
     text-decoration: none;
@@ -104,10 +100,9 @@ header {
 }
 
 .btn:hover {
-    background-color: #172554;
+    background-color: #064e3b;
 }
 
-/* Common Section Styling */
 .section {
     padding: 55px 8%;
     text-align: center;
@@ -115,11 +110,10 @@ header {
 
 .section h2 {
     font-size: 30px;
-    color: #172554;
+    color: #064e3b;
     margin-bottom: 25px;
 }
 
-/* Skills Section - CSS Grid */
 .skills-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -139,10 +133,9 @@ header {
 }
 
 .skill-card h3 {
-    color: #2563eb;
+    color: #059669;
 }
 
-/* Projects Section - CSS Grid */
 .projects-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -162,14 +155,101 @@ header {
 }
 
 .project-card h3 {
-    color: #2563eb;
+    color: #059669;
     margin-bottom: 10px;
 }
 
-/* Footer */
 footer {
-    background-color: #172554;
+    background-color: #064e3b;
     color: white;
     text-align: center;
     padding: 20px;
+}
+
+@media (max-width: 900px) {
+    .skills-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 5%;
+        min-height: auto;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-image img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .section {
+        padding: 45px 5%;
+    }
+}
+
+@media (max-width: 560px) {
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-content h2 {
+        font-size: 20px;
+    }
+
+    .hero-image img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .skill-card,
+    .project-card {
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 10px;
+        font-size: 14px;
+    }
 }
