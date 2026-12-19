@@ -5,7 +5,7 @@ A responsive personal portfolio website built using HTML5 and CSS3.
 ## Features
 
 - Sticky navigation bar with smooth scrolling
-- Hero section with profile image and call-to-action button
+- Hero section with profile image 
 - About Me section
 - Skills section using CSS Grid
 - Projects section using CSS Grid
