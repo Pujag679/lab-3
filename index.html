@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tasty Recipes — simple recipes and ingredients.">
+  <title>Tasty Recipes — Simple Home Cooking</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navbar -->
+  <nav class="navbar site-nav sticky-top" data-bs-theme="dark">
+    <div class="container flex-wrap">
+      <a class="navbar-brand fw-bold" href="index.html">Tasty Recipes</a>
+      <ul class="navbar-nav flex-row flex-wrap gap-1">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="recipes.html">Recipes</a></li>
+        <li class="nav-item"><a class="nav-link" href="submit.html">Submit Recipe</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="flex-grow-1">
+
+    <!-- Hero -->
+    <section class="hero fg-body py-10" data-bs-theme="dark">
+      <div class="container">
+        <span class="badge theme-warning mb-3">New recipes every week</span>
+        <h1 class="fw-bold">Simple recipes for everyday cooking.</h1>
+        <p class="fg-2 mt-3">Easy, tasty meals made with ingredients you already have at home. Browse recipes, follow the steps and enjoy your food.</p>
+        <div class="d-flex flex-wrap gap-2 mt-4">
+          <a href="recipes.html" class="btn btn-solid theme-warning">Browse Recipes</a>
+          <a href="submit.html" class="btn btn-outline theme-inverse">Share a Recipe</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular recipes -->
+    <section class="container py-5">
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+        <div>
+          <h2 class="fw-bold mb-1">Popular Recipes</h2>
+          <p class="fg-3 mb-0">A few favourites to get you started.</p>
+        </div>
+        <a href="recipes.html" class="btn btn-outline theme-success">View All Recipes</a>
+      </div>
+
+      <div class="row row-cols-1 sm:row-cols-2 lg:row-cols-3 g-4">
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="recipe-emoji" aria-hidden="true">🍝</div>
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex flex-wrap gap-2 mb-2">
+                <span class="badge theme-warning">25 min</span>
+              </div>
+              <h5 class="fw-bold">Creamy Tomato Pasta</h5>
+              <p class="fg-3">A rich tomato sauce with garlic, cream and fresh basil.</p>
+              <div class="mt-auto">
+                <span class="small fg-3">Serves 2 · 4.5 / 5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="recipe-emoji" aria-hidden="true">🥞</div>
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex flex-wrap gap-2 mb-2">
+                <span class="badge theme-warning">15 min</span>
+              </div>
+              <h5 class="fw-bold">Fluffy Pancakes</h5>
+              <p class="fg-3">Soft pancakes served warm with honey and fresh fruit.</p>
+              <div class="mt-auto">
+                <span class="small fg-3">Serves 3 · 4.0 / 5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="recipe-emoji" aria-hidden="true">🥗</div>
+            <div class="card-body d-flex flex-column">
+              <div class="d-flex flex-wrap gap-2 mb-2">
+                <span class="badge theme-warning">10 min</span>
+              </div>
+              <h5 class="fw-bold">Fresh Garden Salad</h5>
+              <p class="fg-3">Crisp vegetables with lemon dressing and roasted seeds.</p>
+              <div class="mt-auto">
+                <span class="small fg-3">Serves 2 · 4.5 / 5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer fg-body py-4 text-center" data-bs-theme="dark">
+    <div class="container">
+      <p class="mb-0">&copy; 2026 Tasty Recipes. Simple home cooking for everyone.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+/* Tasty Recipes — small custom layer on top of Bootstrap 6 */
+
+.site-nav,
+.site-footer {
+  background-color: #166534;
+}
+
+.hero {
+  background-color: #15803d;
+}
+
+.recipe-emoji {
+  font-size: 2.5rem;
+  line-height: 1;
+  text-align: center;
+  padding: 1.25rem 0 0;
+}
